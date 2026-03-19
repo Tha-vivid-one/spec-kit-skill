@@ -111,9 +111,10 @@ The skill uses Claude Code's [skills system](https://docs.anthropic.com/en/docs/
 
 Reference templates for each phase's output format are in `references/templates.md` -- Claude reads these when it needs the exact document structure.
 
-## Based on
+## Credits
 
-[github/spec-kit](https://github.com/github/spec-kit) -- GitHub's open-source Spec-Driven Development toolkit. This skill captures the SDD methodology as a Claude Code skill, so you get the structured workflow without installing the CLI.
+- **Methodology**: [github/spec-kit](https://github.com/github/spec-kit) -- GitHub's open-source Spec-Driven Development toolkit. This skill captures the SDD methodology as a Claude Code skill, so you get the structured workflow without installing the CLI.
+- **Co-authored with**: [Claude](https://claude.ai) (Opus 4.6) -- skill creation, eval framework, and documentation were built collaboratively using Claude Code with the [skill-creator](https://skills.sh/anthropics/skills/skill-creator) workflow.
 
 ## License
 
